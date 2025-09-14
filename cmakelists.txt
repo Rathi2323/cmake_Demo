@@ -1,0 +1,4 @@
+cmake_minimum_required(VERSION 3.10) #minimum cmake version
+project(demo C) #project name and language
+
+add_executable(cmake_demo main.c hello.c math.c)
